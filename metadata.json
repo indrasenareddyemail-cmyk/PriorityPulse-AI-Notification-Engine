@@ -1,0 +1,5 @@
+{
+  "name": "PriorityPulse: AI Notification Engine",
+  "description": "An intelligent notification prioritization engine that classifies events into Now, Later, or Never using rule-based logic and Gemini AI. Features deduplication, alert fatigue management, and real-time audit logs.",
+  "requestFramePermissions": []
+}
